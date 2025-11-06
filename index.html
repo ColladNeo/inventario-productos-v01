@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Título y metadatos -->
+  <title>Inventario de Productos (v.01)</title>
+  <meta property="og:title" content="Inventario de Productos (v.01)" />
+  <meta property="og:description" content="Gestor de productos del inventario - UCLA-DCyT." />
+  <meta property="og:image" content="https://proyectos-negocios-v10.vercel.app/resources/logo.png" />
+  <meta property="og:url" content="https://inventario-productos-v01.vercel.app" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="./resources/favicon.png" />
+  <link rel="stylesheet" href="styles.css?v251105-2000" />
+</head>
+
+<body>
+  <h3 style="width: 320px;">INVENTARIO DE PRODUCTOS v.01</h3>
+
+  <!-- Sección principal -->
+  <section id="inventario">
+    <div>
+      <button id="inventario_btAgregarProducto">Agregar Producto</button>
+    </div>
+  </section>
+
+  <!-- Tabla de productos -->
+  <section style="font-size: 10px;">
+    <h3>PRODUCTOS REGISTRADOS</h3>
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 150px;">Nombre</th>
+          <th style="width: 80px;">Precio ($)</th>
+        </tr>
+      </thead>
+      <tbody id="inventario_divProductosRegistrados"> </tbody>
+    </table>
+  </section>
+
+  <!-- Script principal -->
+  <script type="module">
+    import Cl_index from "./dist/Cl_index.js";
+    new Cl_index();
+  </script>
+</body>
+
+</html>
